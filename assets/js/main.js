@@ -2,7 +2,7 @@ const CONTACT_EMAIL = "michimendola@gmail.com";
 
 const typedPhrases = [
   "manual & exploratory testing",
-  "Cypress + TypeScript automation",
+  "manual/automation testing",
   "SQL data validation",
   "clear Jira defect reports",
   "Agile quality delivery",
