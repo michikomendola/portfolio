@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalon UI &amp; API project — Michiko Mendola</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css?v=4" />
+  </head>
+  <body>
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top scrolled">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html">Michiko<span>.</span></a>
+        <a class="nav-link text-white" href="../index.html#work">Back to work</a>
+      </div>
+    </nav>
+
+    <header class="page-hero">
+      <div class="container article-wrap">
+        <p><a href="../index.html#work">← Work</a></p>
+        <h1>Katalon UI &amp; API project</h1>
+        <p>SDET-style practice · Katalon Studio objects, cases, and a smoke suite</p>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container article-wrap">
+        <figure class="article-figure">
+          <img
+            src="../assets/img/katalon-work.png"
+            alt="Sauce Demo login page targeted by the Katalon sample project"
+          />
+        </figure>
+        <p>
+          This is a sample practice project, not production or employer work. It follows a standard
+          Katalon Studio layout: Object Repository for web and REST objects, Test Cases with Groovy
+          scripts, and a Test Suite that runs the smoke set.
+        </p>
+        <p>
+          Code:
+          <a href="https://github.com/michikomendola/portfolio/tree/main/samples/katalon" target="_blank" rel="noopener"
+            >samples/katalon on GitHub</a
+          >.
+        </p>
+
+        <h2>Scope</h2>
+        <ul>
+          <li>UI: Sauce Demo login, locked-out error, add to cart</li>
+          <li>API: Restful Booker list, create/read, update/delete</li>
+        </ul>
+
+        <h2>Tools</h2>
+        <p>Katalon Studio / Runtime Engine, Groovy keywords, Chrome.</p>
+
+        <h2>Test design</h2>
+        <p>
+          Web objects live under <code>Page_Login</code> and <code>Page_Inventory</code>. REST
+          request objects live under <code>API/Booker</code>. Each <code>.tc</code> file pairs with
+          a Groovy script, which is how Katalon stores a case on disk.
+        </p>
+
+        <h2>UI script</h2>
+        <pre class="code-block"><code>WebUI.openBrowser(GlobalVariable.G_SiteURL)
+WebUI.setText(findTestObject('Page_Login/txt_Username'), 'standard_user')
+WebUI.setText(findTestObject('Page_Login/txt_Password'), 'secret_sauce')
+WebUI.click(findTestObject('Page_Login/btn_Login'))
+WebUI.verifyElementText(findTestObject('Page_Inventory/lbl_Title'), 'Products')
+WebUI.closeBrowser()</code></pre>
+
+        <h2>API script</h2>
+        <pre class="code-block"><code>ResponseObject created = WS.sendRequest(findTestObject('API/Booker/POST_CreateBooking'))
+WS.verifyResponseStatusCode(created, 200)
+def bookingId = WS.getElementPropertyValue(created, 'bookingid')
+ResponseObject fetched = WS.sendRequest(findTestObject('API/Booker/GET_Booking', [('bookingId') : bookingId]))
+WS.verifyElementPropertyValue(fetched, 'lastname', 'Sample')</code></pre>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>Maintained by Michiko Mendola</p>
+    </footer>
+  </body>
+</html>

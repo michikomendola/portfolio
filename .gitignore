@@ -4,3 +4,9 @@ Thumbs.db
 node_modules/
 .vscode/
 .idea/
+samples/**/test-results/
+samples/**/playwright-report/
+samples/**/blob-report/
+samples/jmeter/results/
+samples/jmeter/*.jtl
+samples/selenium/screenshots/

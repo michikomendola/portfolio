@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Create a booking and read it back by id.</description>
+   <name>TC_CreateAndGetBooking</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>da637030-55c8-4068-84f3-d582889a1685</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,21 @@
+{
+  "name": "selenium-ui-api-sample",
+  "private": true,
+  "description": "Sample Selenium WebDriver UI tests plus API tests in TypeScript",
+  "scripts": {
+    "test": "mocha --require ts-node/register --timeout 60000 \"tests/**/*.ts\"",
+    "test:ui": "mocha --require ts-node/register --timeout 60000 \"tests/ui.test.ts\"",
+    "test:api": "mocha --require ts-node/register --timeout 30000 \"tests/api.test.ts\""
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.10.2",
+    "@types/selenium-webdriver": "^4.35.7",
+    "mocha": "^11.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.27.0"
+  }
+}

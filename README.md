@@ -48,4 +48,8 @@ npx --yes serve .
 - `index.html` — one-page portfolio
 - `work/` — case studies and sample artifacts
 - `samples/cypress/` — example Cypress specs
+- `samples/playwright/` — Playwright UI & API sample
+- `samples/selenium/` — Selenium UI & API sample
+- `samples/katalon/` — Katalon Studio sample project
+- `samples/jmeter/` — JMeter load and stress plans
 - `assets/` — CSS, JS, favicon
