@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>GET /booking returns a list of booking ids.</description>
+   <name>TC_ListBookings</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>bb412cdd-60b9-4a16-9674-a96703956d88</testCaseGuid>
+</TestCaseEntity>

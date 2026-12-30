@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Standard user can log in to Sauce Demo and see Products.</description>
+   <name>TC_LoginValid</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>c3e85f3c-0734-462e-b9dc-778c0da1a440</testCaseGuid>
+</TestCaseEntity>

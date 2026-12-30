@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Locked-out user sees an error on Sauce Demo.</description>
+   <name>TC_LoginLockedOut</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>7d8bcf13-c426-4eba-9f54-6a69574393b4</testCaseGuid>
+</TestCaseEntity>

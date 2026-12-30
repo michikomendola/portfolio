@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Authenticate, update a booking, then delete it.</description>
+   <name>TC_UpdateAndDeleteBooking</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>853b2c8c-1aac-4504-9b8d-84ad551d1334</testCaseGuid>
+</TestCaseEntity>

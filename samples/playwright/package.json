@@ -1,0 +1,16 @@
+{
+  "name": "playwright-ui-api-sample",
+  "private": true,
+  "description": "Sample Playwright UI and API suite in TypeScript with Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}

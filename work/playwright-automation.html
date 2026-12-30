@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playwright UI &amp; API suite — Michiko Mendola</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css?v=4" />
+  </head>
+  <body>
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top scrolled">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html">Michiko<span>.</span></a>
+        <a class="nav-link text-white" href="../index.html#work">Back to work</a>
+      </div>
+    </nav>
+
+    <header class="page-hero">
+      <div class="container article-wrap">
+        <p><a href="../index.html#work">← Work</a></p>
+        <h1>Playwright UI &amp; API suite</h1>
+        <p>SDET-style practice · TypeScript, Page Object Model, request context</p>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container article-wrap">
+        <figure class="article-figure">
+          <img
+            src="../assets/img/playwright-work.png"
+            alt="Playwright HTML report showing five passing UI and API tests"
+          />
+        </figure>
+        <p>
+          This is a sample practice project, not production or employer work. It shows how I would
+          structure a Playwright suite: page objects for the UI, a separate API folder, and
+          assertions that a reviewer can run locally.
+        </p>
+        <p>
+          Code:
+          <a href="https://github.com/michikomendola/portfolio/tree/main/samples/playwright" target="_blank" rel="noopener"
+            >samples/playwright on GitHub</a
+          >.
+        </p>
+
+        <h2>Scope</h2>
+        <ul>
+          <li>UI: Sauce Demo login, locked-out error, and add-to-cart badge</li>
+          <li>API: Restful Booker auth, create, read, update, delete, and list</li>
+        </ul>
+
+        <h2>Tools</h2>
+        <p>Playwright Test, TypeScript, Chromium/Chrome, HTML reporter.</p>
+
+        <h2>Test design</h2>
+        <p>
+          Locators use Sauce Demo <code>data-test</code> attributes. Page objects own navigation and
+          actions. API tests use Playwright’s <code>request</code> fixture so UI and API share one
+          runner.
+        </p>
+
+        <h2>UI login via a page object</h2>
+        <pre class="code-block"><code>await login.goto();
+await login.login("standard_user", "secret_sauce");
+await expect(page).toHaveURL(/inventory/);
+await expect(inventory.title).toHaveText("Products");</code></pre>
+
+        <h2>API create and read</h2>
+        <pre class="code-block"><code>const created = await request.post(`${BOOKER}/booking`, { data: payload });
+expect(created.status()).toBe(200);
+const { bookingid } = await created.json();
+const fetched = await request.get(`${BOOKER}/booking/${bookingid}`);
+expect((await fetched.json()).lastname).toBe("Sample");</code></pre>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>Maintained by Michiko Mendola</p>
+    </footer>
+  </body>
+</html>

@@ -123,6 +123,18 @@ window.addEventListener("scroll", () => {
   animateCounters();
 });
 
+function closeMobileNavOnClick() {
+  const menu = document.getElementById("navMenu");
+  if (!menu) return;
+  menu.querySelectorAll(".nav-link").forEach((link) => {
+    link.addEventListener("click", () => {
+      if (!menu.classList.contains("show") || !window.bootstrap) return;
+      window.bootstrap.Collapse.getOrCreateInstance(menu).hide();
+    });
+  });
+}
+
 onScrollNav();
 handleContactForm();
 animateSkills();
+closeMobileNavOnClick();

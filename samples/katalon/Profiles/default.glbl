@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description></description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description>Sauce Demo base URL</description>
+      <initValue>'https://www.saucedemo.com'</initValue>
+      <name>G_SiteURL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Default wait in seconds</description>
+      <initValue>10</initValue>
+      <name>G_Timeout</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Restful Booker base URL</description>
+      <initValue>'https://restful-booker.herokuapp.com'</initValue>
+      <name>G_ApiURL</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

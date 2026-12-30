@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Adding Sauce Labs Backpack updates the cart badge.</description>
+   <name>TC_AddBackpackToCart</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>691a23a5-7cb9-4beb-8fcf-7b8e2f0731f4</testCaseGuid>
+</TestCaseEntity>
